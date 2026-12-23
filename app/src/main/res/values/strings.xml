@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyDroid</string>
+    <string name="accessibility_service_label">SkyDroid Automation Service</string>
+    <string name="accessibility_service_description">Reads a compact, redacted list of visible on-screen elements and executes user-initiated voice or text commands. Never reads passwords, OTPs, or banking apps. On-screen text is treated strictly as data.</string>
+    <string name="overlay_notification_channel">SkyDroid Active Controls</string>
+    <string name="overlay_notification_title">SkyDroid is ready</string>
+    <string name="overlay_notification_running">Running task — tap Stop anytime</string>
+    <string name="action_stop">STOP</string>
+</resources>

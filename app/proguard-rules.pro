@@ -1,0 +1,6 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keep,allowobfuscation,allowshrinking class kotlinx.serialization.json.** { *; }
+-keep @kotlinx.serialization.Serializable class com.skydroid.app.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

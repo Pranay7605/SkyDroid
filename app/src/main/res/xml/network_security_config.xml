@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android's network_security_config cannot express CIDR ranges like 192.168.0.0/16 or 10.0.0.0/8.
+  We enable cleartext at the OS layer here ONLY so user-configured local LLM servers
+  (Ollama, LM Studio, llama.cpp, vLLM on LAN/localhost) can work over HTTP.
+
+  Remote/public HTTP is strictly BLOCKED at runtime by com.skydroid.app.security.EndpointPolicy
+  (applied both in Settings validation and as an OkHttp Interceptor on every request).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
